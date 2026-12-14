@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لـ أحمد | من سابينا 🎧</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- لوحة الأنيميشن اللي بتملأ الشاشة بالكامل -->
+  <canvas id="scene"></canvas>
+
+  <!-- شاشة البداية التفاعلية -->
+  <div id="intro-overlay" class="intro-overlay">
+    <div class="intro-content">
+      <div class="tag">موجة خاصة لـ</div>
+      <h1 class="intro-name">AHMED</h1>
+      <p class="intro-sub">في حاجة اتلخبطت بينا.. اضغط عشان نرجعها مظبوطة</p>
+      <button id="start-btn" class="start-btn">
+        <span>اضغط هنا واسمعني 🎧</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- المحتوى السينمائي اللي بيظهر فوق الأنيميشن -->
+  <main id="story-stage" class="story-stage hidden">
+    <header class="top-bar">
+      <div class="brand-name">FOR <strong>AHMED</strong></div>
+      <button id="audio-toggle" class="audio-pill">⏸️ تامر حسني - كل يوم بيفوت عليا</button>
+    </header>
+
+    <div class="stage-body">
+      <!-- الصورة بإطار خفيف: تبدأ في النص وبعد 4 ثواني تروح لليمين وتفضل ثابتة -->
+      <div id="photo-frame" class="photo-frame center-pos hidden">
+        <img src="photo.jpg" alt="سابينا وأحمد" />
+        <span class="photo-caption">Under the Moon • Sabina &amp; Ahmed 🩵</span>
+      </div>
+
+      <!-- صندوق الكلام -->
+      <section class="center-message">
+        <div id="typed-box" class="typed-box"></div>
+        <button id="forgive-btn" class="forgive-btn hidden">خلاص صافي يا لبن؟ 🤝🩵</button>
+      </section>
+    </div>
+  </main>
+
+  <!-- رسالة النهاية -->
+  <div id="final-toast" class="final-toast hidden">
+    <div class="toast-inner">
+      <h2>أحلى أحمد في الدنيا 🩵🤎</h2>
+      <p>
+        وعد مفيش زعل يطول بينا تاني.. نفضل حلوين مع بعض دايمًا.<br />
+        <strong class="modal-sig">— حبيبتك سابينا 🩵</strong>
+      </p>
+      <button id="replay-btn" class="replay-btn">إعادة المشهد ↻</button>
+    </div>
+  </div>
+
+  <!-- مشغل الصوت -->
+  <audio id="bg-audio" preload="auto">
+    <source src="song1.m4a" type="audio/mp4" />
+    <source src="song1.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
